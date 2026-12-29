@@ -146,34 +146,30 @@ canvas[data-campo]{position:absolute;inset:0;width:100%;height:100%;pointer-even
 :root{--fundo:#090a08;--painel:#12150f;--linha:#262b22;--apoio:#b4bbad;--cor:#a8f902;--cor-luz:#dcff8a;--cor-funda:#5a8a00;--sobre-cor:#0b0d09}
 .topo{padding:22px 0}.topo .miolo{display:flex;justify-content:space-between;align-items:center}.topo img{width:132px}.topo a{display:inline-flex;align-items:center;min-height:48px;color:var(--apoio);font-weight:600;font-size:1rem;text-decoration:none}.topo a:hover{color:#fff}
 .abre{text-align:center;padding:14px 0 34px}.abre h1{font-size:clamp(2.2rem,1.2rem + 3.6vw,4.2rem)}.abre .apoio{margin:14px auto 0;font-size:1.08em}
-.rua{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
-.loja{position:relative;display:block;height:100%;color:inherit;text-decoration:none;outline-offset:-4px}
-.fachada{position:relative;display:block;overflow:hidden;aspect-ratio:720/800}.fachada img{position:absolute;inset:0;width:100%;height:auto}
-.fachada::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(transparent,var(--fundo))}
-.vitrine{position:absolute;left:8.4%;top:44.6%;width:53.4%;height:34.6%;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 40%,#26331a,#0d110a 75%)}
-.loja--publicidade .vitrine{display:none}
-.placa{display:grid;gap:8px;padding:4px clamp(12px,1.3vw,24px) 34px;text-align:left}.placa strong{font-size:clamp(1.15rem,.7rem + .95vw,1.7rem);line-height:1.12;letter-spacing:-.02em}.placa small{display:block;font-size:.95rem;font-weight:600;letter-spacing:0;color:var(--cor)}
-.diz{color:var(--apoio);font-size:1rem;line-height:1.45}.pe{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:4px}.pe em{font-style:normal;font-size:.92rem;color:var(--apoio);border:1px solid #3c4436;border-radius:99px;padding:3px 12px}
-.entra{font-weight:700;color:var(--cor)}.entra::after{content:"";display:inline-block;width:.5em;height:.5em;margin-left:.5em;border:solid;border-width:2.5px 2.5px 0 0;rotate:45deg;transition:transform .25s var(--curva)}.loja:hover .entra::after{transform:translate(4px,-4px)}
-/* a rua acende, uma loja por vez */
-.js .acesa,.js .vitrine{animation:acender 1.15s linear calc(.5s + var(--i)*.42s) both}.js .loja--publicidade .acesa{animation:falha 1.5s linear 2.5s both}
-@keyframes acender{0%{opacity:0}6%{opacity:.8}11%{opacity:.1}26%{opacity:.15}30%{opacity:.95}38%{opacity:.35}44%,100%{opacity:1}}
-@keyframes falha{0%,100%{opacity:0}10%{opacity:.5}16%{opacity:0}48%{opacity:.7}56%{opacity:.1}62%{opacity:.45}70%{opacity:0}}
-.loja--publicidade .acesa{opacity:0}.loja--publicidade .placa strong{color:#c9cec3}
-.fachada::before{content:"";position:absolute;inset:0;z-index:1;background:#050604;opacity:0;transition:opacity .35s}
-@media(hover:hover){.rua:has(a.loja:hover) .loja:not(:hover) .fachada::before{opacity:.68}.fachada>*{transition:scale .7s var(--curva);transform-origin:50% 40%}a.loja:hover .fachada img{scale:1.05}a.loja:hover .vitrine{scale:1.05;transform-origin:calc((50% - 8.4%)/.534) -13%}}
-/* o que cada vitrine mostra */
-.vitrine i{display:block;position:relative}
-.rolo{width:62%;height:100%}.rolo b{position:absolute;inset:0 0 12%;border-radius:0 0 3px 3px;background:linear-gradient(180deg,#fff 0 24%,var(--cor) 24% 62%,#fff 62% 70%,#0b0d09 70% 78%,#fff 78%);animation:rolar 6s var(--curva) infinite}@keyframes rolar{0%{transform:translateY(-88%)}26%,90%{transform:none}100%{transform:translateY(-88%)}}
-.grade{width:80%;height:74%;display:grid!important;grid-template-columns:repeat(5,1fr);gap:5%}.grade b{border-radius:3px;background:#33402a}.grade .on{animation:marcar 6s calc(var(--n)*.22s) infinite}@keyframes marcar{0%,8%{background:#33402a}14%,80%{background:var(--cor)}92%,100%{background:#33402a}}
-.leque{width:26%;aspect-ratio:9/15}.leque b{position:absolute;inset:0;border-radius:6px;background:linear-gradient(160deg,#fff,#b9c3ae);box-shadow:0 6px 14px #0008}.leque b:nth-child(1){animation:abre-e 5s var(--curva) infinite}.leque b:nth-child(2){animation:abre-d 5s var(--curva) infinite}.leque b:nth-child(3){background:var(--cor)}.leque b:nth-child(3)::after{content:"";position:absolute;left:36%;top:38%;width:36%;aspect-ratio:1;background:#0b0d09;clip-path:polygon(0 0,100% 50%,0 100%)}
-@keyframes abre-e{0%,10%,100%{transform:none}35%,80%{transform:translateX(-105%) rotate(-10deg)}}@keyframes abre-d{0%,10%,100%{transform:none}35%,80%{transform:translateX(105%) rotate(10deg)}}
-.sinal{width:58%;aspect-ratio:1;margin-top:4%}.sinal b{position:absolute;left:50%;bottom:22%;width:calc(var(--r)*1%);aspect-ratio:1;translate:-50% 50%;border-radius:50%;border:clamp(4px,.55vw,9px) solid var(--cor);clip-path:polygon(50% 50%,0 0,100% 0);opacity:.2;animation:onda 2.4s infinite}.sinal b:nth-child(1){--r:44}.sinal b:nth-child(2){--r:88;animation-delay:.25s}.sinal b:nth-child(3){--r:132;animation-delay:.5s}.sinal u{position:absolute;left:50%;bottom:22%;width:15%;aspect-ratio:1;translate:-50% 50%;border-radius:50%;background:#fff}@keyframes onda{0%,100%{opacity:.2}25%,55%{opacity:1}}
+.rua{list-style:none;width:min(1500px,100% - 2*clamp(20px,4vw,64px));margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(16px,2.3vw,40px)}
+.loja{display:block;height:100%;color:inherit;text-decoration:none;border-radius:999px 999px 14px 14px;outline-offset:8px}
+/* a porta: arco de luz fina por fora, cena por dentro */
+.porta{position:relative;display:block;aspect-ratio:5/8;padding:7px;border-radius:999px 999px 10px 10px;border:1px solid #3a4333;transition:border-color .4s,box-shadow .5s}
+.porta::before{content:"";position:absolute;left:4%;right:4%;bottom:-20px;height:40px;background:radial-gradient(closest-side,#a8f90259,transparent);opacity:.35;transition:opacity .5s}
+.cena-porta{position:relative;display:block;height:100%;overflow:hidden;border-radius:999px 999px 4px 4px;background:#0d110a}
+.cena-porta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:scale .9s var(--curva)}
+.cena-porta::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 68%,#090a08a6);box-shadow:inset 0 0 34px #0009;border-radius:inherit}
+.js .porta{animation:arco .9s var(--curva) calc(.1s + var(--i)*.13s) both}.js .cena-porta img{animation:entra-luz 1.5s var(--curva) calc(.25s + var(--i)*.13s) both}
+@keyframes arco{from{opacity:0;transform:translateY(26px)}}@keyframes entra-luz{from{filter:brightness(0);transform:scale(1.12)}60%{filter:brightness(1.25)}}
+@media(hover:hover){a.loja:hover .porta{border-color:var(--cor);box-shadow:0 0 44px #a8f90224}a.loja:hover .porta::before{opacity:1}a.loja:hover .cena-porta img{scale:1.06}}
+a.loja:focus-visible .porta{border-color:var(--cor)}
+.loja--ads .porta,.loja--publicidade .porta{border-color:#262b22}.loja--ads .porta::before,.loja--publicidade .porta::before{opacity:.12}
+.ondas{position:absolute;left:50%;top:17%;width:46%;translate:-50% 0;overflow:visible;z-index:1}.ondas path{fill:none;stroke:var(--cor-luz);stroke-width:3;stroke-linecap:round;filter:drop-shadow(0 0 5px #a8f902);animation:onda 3.6s ease-in-out infinite}.ondas path:nth-child(2){animation-delay:.3s}.ondas path:nth-child(3){animation-delay:.6s}@keyframes onda{0%,100%{opacity:.5}35%,65%{opacity:1}}
+.placa{display:grid;gap:8px;padding:26px 4px 34px;text-align:center;justify-items:center}.placa strong{font-size:clamp(1.1rem,.72rem + .75vw,1.5rem);line-height:1.15;letter-spacing:-.02em}
+.diz{color:var(--apoio);font-size:1rem;line-height:1.45;max-width:25ch;text-wrap:balance}.pe{margin-top:4px}.pe em{font-style:normal;font-size:.95rem;color:var(--apoio)}
+.entra{font-weight:700;color:var(--cor)}.entra::after{content:"";display:inline-block;width:.45em;height:.45em;margin-left:.5em;border:solid;border-width:2px 2px 0 0;rotate:45deg;translate:0 -.1em;transition:transform .25s var(--curva)}.loja:hover .entra::after{transform:translate(4px,-4px)}
+.loja--ads .placa strong,.loja--publicidade .placa strong{color:#c9cec3}
 /* quem nao sabe a porta comeca pela vontade */
 .quero{padding:clamp(64px,8vw,120px) 0}.quero .miolo{display:grid;gap:36px}.quero ul{border-top:1px solid var(--linha)}.quero li a{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px;padding:14px 4px;border-bottom:1px solid var(--linha);text-decoration:none;font-size:clamp(1.15rem,1rem + .7vw,1.6rem);font-weight:600;line-height:1.25;transition:padding .3s var(--curva),color .3s}.quero li a span{flex:none;color:var(--apoio);font-size:1rem;font-weight:400}.quero li a:hover{color:var(--cor);padding-left:18px}
 .rodape{border-top:1px solid var(--linha);padding:34px 0 56px;color:var(--apoio);font-size:1rem}.rodape .miolo{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}.rodape a{display:inline-flex;align-items:center;min-height:48px;color:#fff;font-weight:600}
 @media(min-width:900px){.quero .miolo{grid-template-columns:.75fr 1.25fr;gap:70px}}
-@media(max-width:899px){.topo{padding:12px 0}.topo img{width:112px}.abre{text-align:left;padding:10px 0 22px}.rua{grid-template-columns:1fr;border-top:1px solid var(--linha)}.loja{display:grid;grid-template-columns:min(43vw,220px) 1fr;border-bottom:1px solid var(--linha);align-items:stretch}.fachada{aspect-ratio:auto;min-height:148px;height:100%}.fachada img{width:100%;top:-14px}.vitrine{top:calc(min(43vw,220px)*.486 - 14px);height:calc(min(43vw,220px)*.384)}.placa{padding:14px 18px;align-content:center;gap:5px}.placa strong{font-size:1.22rem}.fachada::after{display:none}.quero li a{align-items:flex-start;flex-direction:column;gap:2px;justify-content:center}}
-@media(prefers-reduced-motion:reduce){.js .acesa,.js .vitrine,.vitrine b{animation:none!important}.js .loja--publicidade .acesa{opacity:0}.grade .on{background:var(--cor)}.sinal b{opacity:1}}
+@media(max-width:899px){.topo{padding:12px 0}.topo img{width:112px}.abre{text-align:left;padding:10px 0 22px}.rua{grid-template-columns:1fr;gap:26px}.loja{display:grid;grid-template-columns:min(35vw,190px) 1fr;gap:22px;align-items:center;border-radius:14px}.porta{padding:5px;aspect-ratio:5/7}.placa{padding:0;text-align:left;justify-items:start;gap:6px}.placa strong{font-size:1.3rem}.quero li a{align-items:flex-start;flex-direction:column;gap:2px;justify-content:center}}
+@media(min-width:900px) and (max-height:800px){.topo{padding:10px 0}.abre{padding:0 0 22px}.abre h1{font-size:clamp(2.2rem,1rem + 2.8vw,3.2rem)}.abre .apoio{margin-top:8px}.porta{aspect-ratio:5/6.6}.placa{padding:18px 4px 24px;gap:6px}}
+@media(prefers-reduced-motion:reduce){.js .porta,.js .cena-porta img,.ondas path{animation:none!important}.ondas path{opacity:.8}}
 
 html,body{overflow-x:clip;max-width:none}

@@ -13,7 +13,7 @@ export async function generateMetadata() {
   if (!['nexawi.com.br', 'www.nexawi.com.br', 'localhost', '127.0.0.1'].includes(host)) return {}
   return {
     title: 'NexaWi | Comunicação visual, tecnologia, marketing e anúncios',
-    description: 'Adesivos e banners, sistemas, sites, tráfego pago e anúncios no Wi-Fi. Escolha o que o seu negócio precisa e entre.',
+    description: 'Adesivos e banners, sistemas, sites e tráfego pago. Escolha o que o seu negócio precisa e entre.',
     alternates: { canonical: 'https://www.nexawi.com.br/' },
   }
 }
