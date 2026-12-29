@@ -1,5 +1,6 @@
 'use client'
 
+import { currentOrigin, withOrigin } from '@/lib/whatsapp-origin'
 import { Poppins } from 'next/font/google'
 import { useEffect, useMemo, useState } from 'react'
 import {
@@ -31,7 +32,7 @@ const formInicial = {
   website: '',
 }
 
-const WHATSAPP_NEXAWI = '5577988656394'
+const WHATSAPP_NEXAWI = '5577999358704'
 
 function formatCurrency(value) {
   return new Intl.NumberFormat('pt-BR', {
@@ -61,7 +62,7 @@ function buildWhatsAppUrl({ form, planoInteresse }) {
     : 'Tenho interesse em anunciar na NexaWi ADS.'
 
   const message = [
-    'Ola, equipe NexaWi!',
+    'Olá! Vim pelo site da NexaWi Ads.',
     detalhesPlano,
     form.empresa ? `Empresa: ${form.empresa}` : '',
     form.responsavel ? `Responsavel: ${form.responsavel}` : '',
@@ -69,7 +70,7 @@ function buildWhatsAppUrl({ form, planoInteresse }) {
     form.cidade ? `Cidade: ${form.cidade}` : '',
   ].filter(Boolean).join('\n')
 
-  return `https://wa.me/${WHATSAPP_NEXAWI}?text=${encodeURIComponent(message)}`
+  return withOrigin(`https://wa.me/${WHATSAPP_NEXAWI}?text=${encodeURIComponent(message)}`, currentOrigin())
 }
 
 export default function AnunciarPage() {

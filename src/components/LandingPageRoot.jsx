@@ -288,7 +288,7 @@ const [landingConfig, setLandingConfig] = useState({
     'Enquanto você briga por atenção na internet, nós fazemos você aparecer exatamente pra quem já está perto do seu negócio — com o celular na mão.',
   cta_primaria: 'Quero ser visto pelo meu cliente',
   cta_secundaria: 'Como funciona isso?',
-  whatsapp_destino: 'https://wa.me/77988656394',
+  whatsapp_destino: 'https://wa.me/5577999358704',
   cidade_nome: '',
   hero_titulo_linha_1: 'Você está ignorando',
   hero_titulo_linha_2: 'O ÚNICO CLIENTE',
@@ -1923,7 +1923,7 @@ useEffect(() => {
         <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 group">
           <div className="absolute inset-0 bg-[#6be12f] rounded-full animate-ping opacity-20 group-hover:opacity-40 transition-opacity duration-500" />
           <a
-            href="https://wa.me/77988656394"
+            href={`https://wa.me/5577999358704?text=${encodeURIComponent(`Olá! Vim pelo site da NexaWi Ads${/^\/(ads)?\/?$/.test(pathname || '/') ? '' : ` (página ${pathname.slice(1)})`} e quero anunciar no Wi-Fi.`)}`}
             target="_blank"
             rel="noopener noreferrer"
             className="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 bg-[#6be12f] text-black rounded-full shadow-[0_0_20px_rgba(107,225,47,0.4)] hover:shadow-[0_0_40px_rgba(107,225,47,0.8)] transition-all duration-300 hover:-translate-y-2"

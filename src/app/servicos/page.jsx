@@ -2,8 +2,8 @@ import PaginaPronta from '@/components/PaginaPronta'
 import html from '@/paginas/marketing'
 
 export const metadata = {
-  title: 'NexaWi Marketing | Sites, anúncios, design e plaquinhas',
-  description: 'O post, o anúncio e o site que levam o cliente até o seu WhatsApp. Veja os valores e comece por uma peça só.',
+  title: 'NexaWi Marketing | Artes, vídeos, anúncios e sites',
+  description: 'Kits de artes, vídeos animados, gestão de anúncios, páginas de venda e sites. Veja os valores e comece por uma peça só.',
   alternates: { canonical: 'https://www.nexawi.com.br/servicos' },
 }
 

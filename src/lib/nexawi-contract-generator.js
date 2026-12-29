@@ -12,7 +12,7 @@ export const NEXAWI_DEFAULTS = {
   cnpj: '54.954.915/0001-65',
   endereco: 'TV Cuiabá, 42 - Bairro Brasil - Vitória da Conquista - BA',
   email: 'contato@nexawi.com.br',
-  telefone: '77 9 8865-6394',
+  telefone: '77 9 9935-8704',
   suporte: 'Somente via suporte dentro da plataforma ou pelo e-mail contato@nexawi.com.br. WhatsApp ainda não habilitado para suporte.',
   horario_suporte: 'Horário comercial de segunda a sexta-feira. Sexta-feira somente até as 17h.',
 }

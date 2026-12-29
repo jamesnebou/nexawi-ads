@@ -35,7 +35,7 @@ export default function CidadeNotFound() {
           </Link>
 
           <a
-            href="https://wa.me/77988656394"
+            href="https://wa.me/5577999358704?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20NexaWi%20Ads%20e%20quero%20falar%20com%20um%20consultor."
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto px-8 py-4 bg-white/5 backdrop-blur-md text-white font-bold rounded-xl border border-white/10 hover:border-white/30 hover:bg-white/10 transition-all duration-300 text-center"

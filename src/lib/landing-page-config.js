@@ -56,7 +56,7 @@ export async function getLandingPageConfig(slug = '') {
       'Enquanto você briga por atenção na internet, nós fazemos você aparecer exatamente para quem já está perto do seu negócio.',
     cta_primaria: 'Quero ser visto pelo meu cliente',
     cta_secundaria: 'Como funciona isso?',
-    whatsapp_destino: 'https://wa.me/77988656394',
+    whatsapp_destino: 'https://wa.me/5577999358704',
     observacao_precos: 'Planos mensais com fidelidade de 3 meses.',
 
     preco_basico_mensal: Number(globalConfig.preco_basico_mensal_padrao || 147),
