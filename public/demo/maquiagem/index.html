@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR" data-tom="rose">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Página de demonstração para maquiadora | NexaWi</title>
+<meta name="description" content="Página de demonstração criada pela NexaWi para o serviço de maquiagem. Escolha um batom e veja a página mudar de cor.">
+<meta name="robots" content="noindex,follow"><link rel="canonical" href="https://www.nexawi.com.br/demo/maquiagem">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Qual é a sua cor hoje?"><meta property="og:description" content="Página de demonstração criada pela NexaWi. Toque em um batom e veja."><meta property="og:url" content="https://www.nexawi.com.br/demo/maquiagem"><meta property="og:image" content="https://www.nexawi.com.br/demo/maquiagem/midia/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#f3cdcb">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&display=swap">
+<style>
+:root{color-scheme:light;--tom:#b8505f;--forte:#a53d4e;--pele:#f8e3e0;--petala:#f1cbc8;--funda:#40101f;--luz:#fbf3f1;--curva:cubic-bezier(.2,.75,.2,1);--titulo:"Bodoni Moda","Bodoni MT",Didot,serif}
+[data-tom=rubi]{--tom:#a80c1e;--forte:#a80c1e;--pele:#f8dfda;--petala:#f0c1b9;--funda:#460a12;--luz:#fcf3f0}
+[data-tom=vinho]{--tom:#5c0e2a;--forte:#6d1535;--pele:#f3dce3;--petala:#e4b8c6;--funda:#34071a;--luz:#faf2f5}
+[data-tom=nude]{--tom:#a8674f;--forte:#91503a;--pele:#f7e7dd;--petala:#eccfbf;--funda:#432114;--luz:#fcf6f2}
+[data-tom=pink]{--tom:#ce2868;--forte:#b91b59;--pele:#fbe0e8;--petala:#f6c0d1;--funda:#480a26;--luz:#fdf3f6}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--luz);color:var(--funda);font:400 clamp(16px,.95rem + .22vw,18px)/1.6 "Albert Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;transition:background-color .9s,color .9s}
+h1,h2,h3,p,ul,ol,figure,dl,dd,fieldset{margin:0;padding:0;border:0}ul,ol{list-style:none}img{display:block;max-width:100%}a{color:inherit}button,input,select{font:inherit;color:inherit}
+h1,h2,h3,.fala,.falas,.espelho,.grande,.nome,.qual,.valor strong{font-variation-settings:"opsz" 26}
+h1,h2,.fala{font-family:var(--titulo);font-weight:400;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(3.1rem,1.2rem + 7.2vw,7.6rem)}h2{font-size:clamp(2.5rem,1.3rem + 4.3vw,5rem)}h3{font-family:var(--titulo);font-weight:400;font-size:clamp(1.7rem,1.3rem + 1.4vw,2.5rem);line-height:1.1;letter-spacing:-.01em}
+i{font-style:italic}.miolo{width:min(1240px,100% - 40px);margin-inline:auto}.apoio{max-width:44ch;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--forte);outline-offset:4px;border-radius:6px}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border:0;border-radius:99px;background:var(--forte);color:#fff;font-weight:600;text-decoration:none;cursor:pointer;transition:background-color .9s,transform .3s var(--curva),box-shadow .3s;box-shadow:0 16px 34px -16px var(--forte)}
+.botao:hover{transform:translateY(-3px);box-shadow:0 24px 40px -16px var(--forte)}.botao:active{transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* 1. Abertura */
+.abre{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:var(--petala);transition:background-color .9s}
+.abre picture{position:absolute;inset:0;opacity:0;transition:opacity 1s}.abre picture.on{opacity:1}.abre picture img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.js .abre picture.on img{animation:chega 1.6s var(--curva)}@keyframes chega{from{transform:scale(1.05)}}
+.topo{position:absolute;inset:0 0 auto;z-index:3;padding:24px 0}.topo .miolo{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.nome{font-family:var(--titulo);font-size:1.6rem;text-decoration:none;letter-spacing:-.01em}.topo nav{display:none;gap:30px}.topo nav a{text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}.topo nav a:hover{border-color:currentColor}
+.abre__texto{position:relative;z-index:2;padding-top:104px}.abre .apoio{margin:18px 0 22px;max-width:36ch}
+.tons{display:flex;gap:4px;margin:0 0 24px -7px}.tom{position:relative;width:52px;height:52px;border:0;background:none;padding:0;cursor:pointer}
+.tom::before{content:"";position:absolute;inset:8px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff9 0 6%,transparent 26%),var(--c);box-shadow:0 5px 12px -4px var(--c);transition:transform .35s var(--curva)}
+.tom::after{content:"";position:absolute;inset:2px;border-radius:50%;border:1.5px solid var(--c);opacity:0;transform:scale(.8);transition:.35s var(--curva)}.tom[aria-pressed=true]::after{opacity:1;transform:none}.tom:hover::before{transform:scale(1.1)}
+.qual{display:block;font-family:var(--titulo);font-style:italic;font-size:1.35rem;margin-bottom:6px}
+@media(min-width:800px){.topo nav{display:flex}.abre{min-height:max(640px,100vh)}.abre__texto{min-height:max(640px,100vh);padding:120px 0 60px;display:grid;align-content:center;justify-items:start}h1{max-width:7ch}}
+
+/* 2. Pó compacto */
+.po{position:relative;background:#25050f;color:#fbe9e6}.js .po{height:460vh}.palco{position:relative;height:100vh;height:100svh;overflow:hidden}.js .palco{position:sticky;top:0}
+.palco canvas,.palco>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.js .palco>img{display:none}
+.falas p{position:absolute;left:0;right:0;top:9%;margin-inline:auto;width:min(92vw,17ch);text-align:center;font-family:var(--titulo);font-size:clamp(1.9rem,1rem + 2.1vw,3.6rem);line-height:1.08;text-wrap:balance}
+.falas p:nth-child(2){top:auto;bottom:8%}.js .falas p{opacity:0;will-change:opacity,transform}.espelho{position:absolute;left:0;right:0;bottom:7%;text-align:center;color:#40101f;font-family:var(--titulo);font-size:clamp(3.2rem,1.2rem + 6.6vw,7.6rem);line-height:.98;letter-spacing:-.02em;z-index:2}.js .espelho{opacity:0}
+@media(min-width:800px){.espelho{text-align:left;left:6vw;bottom:11%}}
+html:not(.js) .falas{position:absolute;inset:0;display:grid;align-content:start}html:not(.js) .falas p{position:static;font-size:1.5rem;padding-top:16px;width:92vw}
+@media(min-width:800px){.falas p{top:0;bottom:0;left:6vw;right:auto;margin:auto 0;height:max-content;width:20vw;text-align:left}.falas p:nth-child(2){top:0;bottom:0;left:auto;right:6.5vw;width:19.5vw}}
+.calmo .po{height:auto}.calmo .falas p,.calmo .espelho{opacity:1}.calmo .falas p:nth-child(2){display:none}
+
+/* 3. Ocasiões */
+.ocas{padding:clamp(70px,9vw,130px) 0 clamp(80px,11vw,150px)}.ocas .cab{display:grid;gap:22px;margin-bottom:clamp(44px,6vw,84px)}
+.galeria{display:grid;gap:56px 28px}.oca{display:grid;gap:18px;align-content:start}.oca figure{position:relative;margin-bottom:14px}.arco{overflow:hidden;border-radius:48% 48% 14px 14px/38% 38% 14px 14px;aspect-ratio:1/1.24}.arco img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--curva)}.oca:hover .arco img{transform:scale(1.05)}
+.mini{position:absolute;right:-8px;bottom:-26px;width:44%;border-radius:50%;border:6px solid var(--luz);transition:border-color .9s,transform .8s var(--curva)}.oca:hover .mini{transform:translateY(-8px) rotate(-5deg)}
+.oca p{max-width:34ch}.oca a{justify-self:start;padding:10px 0;font-weight:600;color:var(--forte);text-underline-offset:6px;text-decoration-thickness:1px}
+@media(min-width:800px){.ocas .cab{grid-template-columns:1.4fr 1fr;align-items:end}.galeria{grid-template-columns:repeat(4,1fr)}.oca:nth-child(even){margin-top:84px}}
+@media(min-width:560px) and (max-width:799px){.galeria{grid-template-columns:1fr 1fr}}
+
+/* 4. Passe o pincel */
+.pele{position:relative;background:var(--pele);transition:background-color .9s;min-height:min(100vh,900px);display:grid;place-items:center;overflow:hidden;touch-action:pan-y;cursor:none}
+.pele .fala{font-size:clamp(2.9rem,1rem + 8vw,8.4rem);text-align:center;padding:90px 20px}.pele .fala i{color:var(--forte);transition:color .9s}
+.pele canvas{position:absolute;inset:0;width:100%;height:100%}.pele .pinc{position:absolute;left:0;top:0;width:clamp(74px,9vw,128px);pointer-events:none;will-change:transform;filter:drop-shadow(26px 30px 18px #40101f55)}
+.dica{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;z-index:2}.dica button{min-height:48px;padding:8px 24px;border-radius:99px;border:0;background:#fff;color:var(--funda);font-weight:600;cursor:pointer;box-shadow:0 10px 26px -12px #40101f99}
+html:not(.js) .pele canvas,html:not(.js) .pinc,html:not(.js) .dica,.calmo .pele canvas,.calmo .pinc,.calmo .dica{display:none}.calmo .pele{cursor:auto}
+
+/* 5. O caminho */
+.dia{padding:clamp(90px,11vw,160px) 0}.dia h2{max-width:11ch;margin-bottom:clamp(50px,7vw,100px)}
+.trilha{position:relative;display:grid;gap:clamp(56px,8vw,110px);padding-left:64px}.trilha svg{position:absolute;left:0;top:0;width:52px;height:100%;overflow:visible}
+.trilha path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}.trilha .t0{stroke:var(--petala);stroke-width:3}.trilha .t1{stroke:var(--tom);stroke-width:20;transition:stroke .9s}.trilha .t2{stroke:#fff;stroke-opacity:.38;stroke-width:3}
+.trilha li{display:grid;gap:10px;max-width:46ch}.cf{max-width:none!important}.cf>div{display:grid;gap:10px;max-width:46ch}.cf img{width:100%;border-radius:200px 200px 14px 14px;aspect-ratio:1/1.2;object-fit:cover;margin-bottom:12px}.trilha time{color:var(--forte);font-weight:600;transition:color .9s}
+@media(min-width:800px){.trilha{padding:0}.trilha svg{left:50%;width:200px;translate:-50% 0}.trilha li{width:36%}.trilha li:nth-child(odd){justify-self:end}.trilha li.cf{width:100%;grid-template-columns:36% 36%;justify-content:space-between;align-items:center}}
+
+/* 6. Reserva */
+.reserva{background:var(--petala);transition:background-color .9s;padding:clamp(80px,10vw,140px) 0}.reserva .miolo{display:grid;gap:44px}.reserva .cab{display:grid;gap:18px}
+.monta{display:grid;border-radius:34px;overflow:hidden;background:#fff;box-shadow:0 50px 90px -60px var(--funda)}.monta form{padding:clamp(24px,4vw,54px);display:grid;gap:32px;align-content:start}
+legend,.rot{font-weight:600;padding:0;margin-bottom:12px;display:block}.ops{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ops label{position:relative;display:block;cursor:pointer}.ops input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ops span{display:grid;place-items:center;text-align:center;min-height:54px;padding:8px 10px;border-radius:16px;border:1.5px solid var(--petala);line-height:1.25;transition:.3s}.ops input:checked+span{background:var(--pele);border-color:var(--forte);font-weight:600}.ops input:focus-visible+span{outline:3px solid var(--forte);outline-offset:3px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}.conta{display:flex;align-items:center;justify-content:space-between;border:1.5px solid var(--petala);border-radius:16px;height:56px}.conta button{width:50px;height:52px;border:0;background:none;font-size:1.5rem;cursor:pointer;color:var(--forte)}.conta output{font-weight:600;font-size:1.15rem}
+#hora{width:100%;height:56px;border-radius:16px;border:1.5px solid var(--petala);background:#fff;padding:0 14px;font-size:1.05rem;font-weight:600}
+.saida{background:var(--funda);color:#fdeeeb;padding:clamp(28px,4vw,54px);display:grid;gap:26px;align-content:space-between;transition:background-color .9s}.saida .grande{font-family:var(--titulo);font-size:clamp(4.6rem,3rem + 6vw,8.4rem);line-height:.9;letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.barra{display:flex;gap:4px;height:40px}.barra b{flex:var(--t);border-radius:10px;background:var(--petala);opacity:.85;transition:flex .5s var(--curva)}.barra b:first-child{background:var(--pele);opacity:1}.pontas{display:flex;justify-content:space-between;font-size:.95rem;margin-top:8px}
+.valor{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid #ffffff38;padding-top:20px}.valor strong{font-family:var(--titulo);font-weight:400;font-size:2.2rem;white-space:nowrap}.saida .botao{background:#fff;color:var(--funda);box-shadow:none;width:100%}.saida small{font-size:.9rem;opacity:.85}
+@media(min-width:900px){.reserva .cab{grid-template-columns:1.4fr 1fr;align-items:end}.monta{grid-template-columns:1.1fr 1fr}}
+dialog{border:0;border-radius:28px;padding:34px;width:min(480px,100% - 32px);color:var(--funda);background:#fff}dialog::backdrop{background:#25050fb0}dialog h3{margin-bottom:14px}.balao{background:#e2f6d5;color:#17301a;border-radius:18px 18px 4px 18px;padding:16px 18px;margin:0 0 18px;white-space:pre-line}dialog .botao{width:100%;margin-top:22px}
+
+/* 7. Perguntas e convite */
+.fim{padding-top:clamp(90px,11vw,150px)}.duvidas{display:grid;gap:34px;margin-bottom:clamp(80px,10vw,140px)}details{border-bottom:1px solid var(--petala)}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-weight:600;font-size:1.1em}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:15px;height:15px;background:linear-gradient(var(--forte),var(--forte)) 50%/100% 2px no-repeat,linear-gradient(var(--forte),var(--forte)) 50%/2px 100% no-repeat;transition:transform .35s var(--curva)}details[open] summary::after{transform:rotate(45deg)}details p{padding:0 40px 24px 0;max-width:58ch}
+.convite{position:relative;background:var(--forte);color:#fff;transition:background-color .9s;overflow:hidden;padding:clamp(80px,11vw,150px) 0 34px}.convite h2{max-width:9ch;margin-bottom:34px;font-size:clamp(3rem,1.3rem + 6.6vw,7.4rem)}.convite .botao{background:#fff;color:var(--funda);box-shadow:none}
+.convite>img{position:absolute;right:0;top:0;width:46%;height:100%;object-fit:cover;object-position:50% 25%;-webkit-mask:linear-gradient(90deg,transparent,#000 45%);mask:linear-gradient(90deg,transparent,#000 45%)}.convite .miolo{position:relative}.rodape{margin-top:clamp(80px,10vw,140px);padding-top:24px;border-top:1px solid #ffffff4d;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-size:.95rem}.rodape p{max-width:62ch}@media(min-width:800px){.rodape{width:50%;display:grid}}
+@media(min-width:900px){.duvidas{grid-template-columns:1fr 1.3fr}}@media(max-width:799px){.convite{padding-top:0}.convite>img{position:static;width:100%;height:112vw;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}.convite h2{margin-top:-8px}}
+
+.doca{display:none}@media(min-width:1100px){.js .doca{display:grid;position:fixed;right:16px;top:50%;translate:0 -50%;z-index:9;padding:6px 2px;border-radius:99px;background:#fffffff0;box-shadow:0 14px 34px -14px #40101f88;opacity:0;visibility:hidden;transition:.5s}.js .doca.on{opacity:1;visibility:visible}.doca .tom{width:46px;height:46px}}
+.js [data-entra]{opacity:0;transform:translateY(38px);transition:opacity .9s,transform 1.1s var(--curva);transition-delay:var(--d,0s)}.js [data-entra].visto,.calmo [data-entra]{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.calmo .falas p,html:not(.js) .falas p{display:none}
+
+/* Só na versão do site da NexaWi */
+.aviso{background:var(--funda);color:#fff;transition:background-color .9s;font-size:.95rem;line-height:1.3}.aviso .miolo{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px}.aviso a{display:inline-flex;align-items:center;min-height:48px;font-weight:600;white-space:nowrap}.aviso b{font-weight:400}
+.abre{min-height:calc(100svh - 48px)}@media(min-width:800px){.abre,.abre__texto{min-height:max(640px,100vh - 48px)}}@media(max-width:799px){.aviso span{display:none}}
+.topo{top:48px}@media(max-width:799px){.topo{padding-top:16px}.abre__texto{padding-top:82px}.abre .apoio{margin:12px 0 14px}.tons{margin-bottom:14px}}@media(min-width:900px){.quero .miolo{grid-template-columns:1fr 1fr;column-gap:60px}.quero h2{grid-row:1/3}.quero .apoio{align-self:end}}
+.quero{background:#0a0a0b;color:#fff;padding:clamp(72px,9vw,120px) 0}.quero .miolo{display:grid;gap:26px;justify-items:start}.quero h2{max-width:15ch}.quero .botao{background:#a8f902;color:#0a0a0b;box-shadow:none}.quero .linha{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}.quero .linha a:not(.botao){display:inline-flex;align-items:center;min-height:48px}
+.dialogo2{display:flex;justify-content:center;min-height:48px;align-items:center;margin-top:8px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="aviso"><div class="miolo"><b>Demonstração<span> criada pela NexaWi. A marca Lia Rosa é fictícia.</span></b><a href="https://wa.me/5577999358704?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20de%20maquiagem%20do%20site%20nexawi.com.br%20e%20quero%20um%20site%20assim.">Quero um site assim</a></div></div>
+<header class="topo"><div class="miolo"><a class="nome" href="#inicio">Lia Rosa</a><nav aria-label="Seções"><a href="#ocasioes">Ocasiões</a><a href="#dia">Como funciona</a><a href="#reserva">Horários e valores</a></nav></div></header>
+<main>
+<section class="abre" id="inicio">
+  <picture class="on"><source media="(max-width:799px)" srcset="/demo/maquiagem/midia/tons/rose-c.webp"><img src="/demo/maquiagem/midia/tons/rose.webp" alt="Batom rosé aberto, com a tampa ao lado, sobre fundo rosa" fetchpriority="high"></picture>
+  <div class="miolo abre__texto">
+    <h1>Qual é a sua cor hoje?</h1>
+    <p class="apoio">Maquiagem para noivas, festas e ensaios, feita no seu tom. Toque em um batom e veja.</p>
+    <div><span class="qual" id="qual" aria-live="polite">Rosé</span><div class="tons" role="group" aria-label="Escolha o tom"></div></div>
+    <a class="botao" href="#reserva">Reservar meu horário</a>
+  </div>
+</section>
+
+<section class="po" aria-label="Como eu trabalho">
+  <div class="palco"><img src="/demo/maquiagem/midia/p-veu.webp" alt="Perfil de uma mulher atrás de um véu claro"><canvas aria-hidden="true"></canvas>
+    <div class="falas"><p>Tudo começa antes&nbsp;do&nbsp;pincel.</p><p>Eu olho a sua pele, a roupa e a luz do lugar.</p></div>
+    <div class="espelho">Continua<br>sendo <i>você</i>.</div>
+  </div>
+</section>
+
+<section class="ocas" id="ocasioes"><div class="miolo">
+  <div class="cab" data-entra><h2>Uma maquiagem para cada ocasião</h2><p class="apoio">A luz da igreja não é a da pista de dança. Por isso cada dia pede um preparo.</p></div>
+  <div class="galeria">
+    <article class="oca" data-entra><figure><div class="arco"><img src="/demo/maquiagem/midia/p-noiva.webp" loading="lazy" alt="Noiva sorrindo enquanto recebe a maquiagem dos olhos"></div><img class="mini" src="/demo/maquiagem/midia/noiva.webp" loading="lazy" alt=""></figure><h3>Noiva</h3><p>Com teste antes, para no dia você já saber como vai ficar.</p><a href="#reserva" data-vai="noiva">Ver horário de noiva</a></article>
+    <article class="oca" data-entra style="--d:.1s"><figure><div class="arco"><img src="/demo/maquiagem/midia/p-festa.webp" loading="lazy" alt="Olho com sombra e brilho dourado"></div><img class="mini" src="/demo/maquiagem/midia/festa.webp" loading="lazy" alt=""></figure><h3>Festa e formatura</h3><p>Olhos marcados, pele leve e acabamento para foto com flash.</p><a href="#reserva" data-vai="festa">Ver horário de festa</a></article>
+    <article class="oca" data-entra style="--d:.2s"><figure><div class="arco"><img src="/demo/maquiagem/midia/p-ensaio.webp" loading="lazy" alt="Mulher com sombra rosa sobre fundo rosado"></div><img class="mini" src="/demo/maquiagem/midia/social.webp" loading="lazy" alt=""></figure><h3>Ensaio de fotos</h3><p>Cores pensadas junto com a roupa, o cenário e a câmera.</p><a href="#reserva" data-vai="ensaio">Ver horário de ensaio</a></article>
+    <article class="oca" data-entra style="--d:.3s"><figure><div class="arco"><img src="/demo/maquiagem/midia/p-aula.webp" loading="lazy" alt="Mulher passando blush com pincel e olhando no espelho"></div><img class="mini" src="/demo/maquiagem/midia/aula.webp" loading="lazy" alt=""></figure><h3>Aula para você</h3><p>Você aprende no seu rosto, com os produtos que já tem em casa.</p><a href="#reserva" data-vai="aula">Ver horário de aula</a></article>
+  </div>
+</div></section>
+
+<section class="pele" aria-label="Passe o pincel e veja a frase">
+  <p class="fala">A maquiagem some.<br><i>Você aparece.</i></p>
+  <canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas><img class="pinc" src="/demo/maquiagem/midia/pincel.webp" alt="">
+  <div class="dica"><button type="button">Espalhar o pó de novo</button></div>
+</section>
+
+<section class="dia" id="dia"><div class="miolo">
+  <h2 data-entra>Do primeiro oi ao último retoque</h2>
+  <ol class="trilha"><svg viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path class="t0" d="M50 0C110 120 -10 220 50 340S-10 560 50 680 110 880 50 1000"/><path class="t1" pathLength="1" d="M50 0C110 120 -10 220 50 340S-10 560 50 680 110 880 50 1000"/><path class="t2" pathLength="1" d="M50 0C110 120 -10 220 50 340S-10 560 50 680 110 880 50 1000"/></svg>
+    <li data-entra><time>Hoje</time><h3>Você me conta</h3><p>A data, o lugar, a roupa e uma foto de maquiagem que você gosta.</p></li>
+    <li data-entra class="cf"><img src="/demo/maquiagem/midia/p-artista.webp" loading="lazy" alt="Noiva sentada sendo maquiada perto da janela"><div><time>Semanas antes</time><h3>A gente testa</h3><p>Noivas fazem o teste completo. Você fotografa, vive o dia e me diz o que mudar.</p></div></li>
+    <li data-entra><time>Na véspera</time><h3>Você só descansa</h3><p>Eu mando o horário certo e o que fazer com a pele na noite anterior.</p></li>
+    <li data-entra class="cf"><img src="/demo/maquiagem/midia/p-verde.webp" loading="lazy" alt="Mulher de olhos fechados recebendo blush com pincel"><div><time>No dia</time><h3>Você se olha</h3><p>Com calma e com tempo de sobra. O batom fica com você para retocar.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="reserva" id="reserva"><div class="miolo">
+  <div class="cab" data-entra><h2>A que horas a gente começa?</h2><p class="apoio">Conte como vai ser o seu dia. A conta do horário e do valor aparece na hora.</p></div>
+  <div class="monta" data-entra>
+    <form>
+      <fieldset><legend>Para qual ocasião?</legend><div class="ops" id="ocs"></div></fieldset>
+      <div class="duo"><div><span class="rot" id="lq">Quantas pessoas?</span><div class="conta" role="group" aria-labelledby="lq"><button type="button" data-q="-1" aria-label="Menos uma pessoa">&minus;</button><output id="qtd">1</output><button type="button" data-q="1" aria-label="Mais uma pessoa">+</button></div></div>
+      <div><label class="rot" for="hora">Pronta às</label><input type="time" id="hora" value="17:00" step="300" required></div></div>
+      <fieldset><legend>Onde?</legend><div class="ops"><label><input type="radio" name="onde" value="atelie" checked><span>No ateliê</span></label><label><input type="radio" name="onde" value="voce"><span>Vou até você</span></label></div></fieldset>
+    </form>
+    <div class="saida" aria-live="polite">
+      <div><p>Começamos às</p><p class="grande" id="ini">15:00</p></div>
+      <div><div class="barra" id="barra" aria-hidden="true"></div><p class="pontas"><span id="dur">2 h de atendimento</span><span id="fimh">Pronta às 17:00</span></p></div>
+      <div class="valor"><span>Valor do exemplo</span><strong id="val">R$ 680</strong></div>
+      <div><button class="botao" type="button" id="pedir">Pedir este horário</button></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="fim"><div class="miolo duvidas">
+  <h2 data-entra>Antes de marcar</h2>
+  <div data-entra>
+    <details open><summary>Preciso levar alguma coisa?</summary><p>Só o rosto limpo. Se você usa um produto por orientação médica, traga para eu incluir na preparação.</p></details>
+    <details><summary>Tenho pele sensível. Pode fazer?</summary><p>Me conte antes. Eu separo os produtos e, se for preciso, fazemos um teste em uma parte pequena da pele.</p></details>
+    <details><summary>E se eu não gostar de algum detalhe?</summary><p>A gente ajusta na hora, antes de você sair. O horário já conta com esse tempo.</p></details>
+    <details><summary>Você atende em outra cidade?</summary><p>Sim. O deslocamento entra no valor e fica combinado antes da reserva.</p></details>
+  </div>
+</div>
+<div class="convite"><img src="/demo/maquiagem/midia/p-madura.webp" alt="Mulher de olhos fechados recebendo sombra com pincel" loading="lazy"><div class="miolo"><h2>Vamos marcar o seu dia?</h2><a class="botao" href="#reserva">Reservar meu horário</a>
+  <footer class="rodape"><p>Lia Rosa é uma marca fictícia. Nome e valores são de demonstração. Fotos de pessoas do Unsplash: não são clientes.</p><p>Página criada pela NexaWi</p></footer></div></div>
+<section class="quero"><div class="miolo"><h2>E a página do seu negócio?</h2><p class="apoio">Esta é uma demonstração. A sua nasce do que você faz, com as suas fotos, as suas cores e o seu WhatsApp. O valor depende do que ela precisar ter.</p><div class="linha"><a class="botao" href="https://wa.me/5577999358704?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20de%20maquiagem%20do%20site%20nexawi.com.br%20e%20quero%20um%20site%20assim.">Quero um site assim</a><a href="/servicos#paginas">Ver serviços e valores</a></div></div></section>
+</section>
+</main>
+<div class="doca" role="group" aria-label="Trocar a cor da página"></div>
+<dialog aria-labelledby="dt"><h3 id="dt">O pedido chega pronto</h3><p class="balao" id="msg"></p><p>Na página de verdade, esta mensagem abre no WhatsApp da maquiadora. Aqui é só uma demonstração e nada foi enviado.</p><form method="dialog"><button class="botao">Entendi</button></form><a class="dialogo2" href="https://wa.me/5577999358704?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20de%20maquiagem%20do%20site%20nexawi.com.br.%20Vi%20o%20pedido%20chegar%20pronto%20e%20quero%20um%20site%20assim.">Quero um site assim</a></dialog>
+
+<script>
+(() => {
+const $=(s,b=document)=>b.querySelector(s),$$=(s,b=document)=>[...b.querySelectorAll(s)],raiz=document.documentElement;
+const calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;if(calmo)raiz.classList.add("calmo");
+const lim=(n,a=0,b=1)=>Math.min(b,Math.max(a,n)),suave=x=>x*x*(3-2*x),faixa=(p,a,b)=>lim((p-a)/(b-a));
+
+/* tons */
+const TONS={rose:["Rosé","#b8505f"],rubi:["Rubi","#a80c1e"],vinho:["Vinho","#5c0e2a"],nude:["Nude","#a8674f"],pink:["Pink","#ce2868"]},abre=$(".abre"),fotos={rose:$(".abre picture")};
+let tom="rose",pintarPo=()=>{};
+const foto=t=>fotos[t]||(fotos[t]=(()=>{const p=document.createElement("picture"),s=document.createElement("source"),i=new Image;s.media="(max-width:799px)";s.srcset=`/demo/maquiagem/midia/tons/${t}-c.webp`;i.alt="";p.append(s,i);$(".topo+main .abre").insertBefore(p,$(".abre__texto"));i.src=`/demo/maquiagem/midia/tons/${t}.webp`;return p})());
+const escolher=async t=>{tom=t;const f=foto(t);try{await $("img",f).decode()}catch{}if(tom!==t)return;raiz.dataset.tom=t;Object.values(fotos).forEach(x=>x.classList.toggle("on",x===f));$("#qual").textContent=TONS[t][0];$$(".tom").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===t));$("meta[name=theme-color]").content=getComputedStyle(raiz).getPropertyValue("--petala").trim();pintarPo()};
+$$(".tons,.doca").forEach(g=>g.append(...Object.entries(TONS).map(([t,[n,c]])=>{const b=document.createElement("button");b.type="button";b.className="tom";b.dataset.t=t;b.style.setProperty("--c",c);b.setAttribute("aria-label",n);b.setAttribute("aria-pressed",t===tom);b.onclick=()=>escolher(t);return b})));
+addEventListener("load",()=>setTimeout(()=>Object.keys(TONS).forEach(foto),1200));
+
+/* entradas */
+const olho=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visto");olho.unobserve(e.target)}}),{rootMargin:"0px 0px -12% 0px"});$$("[data-entra]").forEach(e=>olho.observe(e));
+const fora=new Set,vd=new IntersectionObserver(l=>{l.forEach(e=>e.isIntersecting?fora.add(e.target):fora.delete(e.target));$(".doca").classList.toggle("on",!fora.size)});[abre,$(".convite")].forEach(x=>vd.observe(x));
+
+/* pó compacto: quadros e mergulho no espelho */
+const po=$(".po"),tela=$(".palco canvas"),cx=tela.getContext("2d"),falas=$$(".falas p"),esp=$(".espelho"),N=34;
+const ESP={po:[0.5, 0.34, 0.161],poc:[0.5, 0.388, 0.281]};const veu=new Image;let modo="",qs=[],L=0,A=0;
+const carregar=m=>{modo=m;qs=Array.from({length:N},(_,i)=>{const q=new Image;q.onload=pedir;q.src=`/demo/maquiagem/midia/${m}/${String(i).padStart(2,"0")}.webp`;return q})};
+const medir=()=>{const d=Math.min(devicePixelRatio||1,2);L=tela.clientWidth;A=tela.clientHeight;tela.width=L*d;tela.height=A*d;cx.setTransform(d,0,0,d,0,0);const m=L/A<.85?"poc":"po";if(perto&&m!==modo)carregar(m);pintar()};
+let perto=false,pedido=0;const pedir=()=>{pedido||(pedido=requestAnimationFrame(pintar))};
+const perna=$$(".trilha path").slice(1),trilha=$(".trilha");perna.forEach(p=>p.style.strokeDasharray="1 1");
+function pintar(){pedido=0;const v=innerHeight,r=po.getBoundingClientRect();
+ if(r.top<v&&r.bottom>0&&qs.length){const p=calmo?.7:lim(-r.top/(r.height-v)),k=Math.round(faixa(p,.04,.66)*(N-1));let q=qs[k];for(let j=k;j>=0&&!(q.complete&&q.naturalWidth);j--)q=qs[j];
+  if(q.naturalWidth){const[mx,my,mr]=ESP[modo],e=calmo?1:suave(faixa(p,.7,.93)),b=Math.max(L/q.naturalWidth,A/q.naturalHeight),w=q.naturalWidth*b,h=q.naturalHeight*b,ox=(L-w)/2+mx*w,oy=(A-h)/2+my*h,raio=mr*w*.965,S=Math.hypot(L,A)/2/raio*1.03,s=Math.pow(S,e),px=ox+(L/2-ox)*e,py=oy+(A/2-oy)*e;
+   cx.drawImage(q,px-mx*w*s,py-my*h*s,w*s,h*s);const v=calmo?1:faixa(p,.58,.68);
+   if(v&&veu.naturalWidth){const R=raio*s,nw=veu.naturalWidth,nh=veu.naturalHeight,fx=nw>1500?.62:.5,fy=nw>1500?.36:.36,cob=(a,b)=>Math.max(a/nw,b/nh),x0=Math.max(0,px-R),x1=Math.min(L,px+R),y0=Math.max(0,py-R),y1=Math.min(A,py+R),c=Math.max(cob(2*raio,2*raio)*Math.pow(cob(L,A)/cob(2*raio,2*raio),e),cob(x1-x0,y1-y0)),W=nw*c,H=nh*c,X=lim(px-fx*W,x1-W,x0),Y=lim(py-fy*H,y1-H,y0);cx.save();cx.globalAlpha=v;cx.beginPath();cx.arc(px,py,raio*s,0,7);cx.clip();cx.drawImage(veu,X,Y,W,H);cx.restore()}
+   if(!calmo){const g=faixa(p,.88,.96);esp.style.opacity=g;esp.style.transform=`translateY(${(1-suave(g))*40}px)`}}
+  if(!calmo){const o=(a,b,c,d)=>Math.min(faixa(p,a,b),1-faixa(p,c,d));[[-1,0,.2,.27],[.33,.4,.56,.63]].forEach((f,i)=>{const n=o(...f);falas[i].style.opacity=n;falas[i].style.transform=`translateY(${(1-n)*(p<(f[1]+f[2])/2?24:-24)}px)`})}}
+ const t=trilha.getBoundingClientRect(),d=calmo?1:lim((v*.72-t.top)/t.height);perna.forEach(p=>{p.style.strokeDashoffset=1-d;p.style.opacity=d>.003?1:0});
+}
+new IntersectionObserver((l,o)=>{if(l[0].isIntersecting){perto=true;o.disconnect();veu.onload=pedir;veu.src=innerWidth/innerHeight<.85?"/demo/maquiagem/midia/p-veu.webp":"/demo/maquiagem/midia/p-veu-l.webp";medir()}},{rootMargin:"150% 0px"}).observe(po);
+addEventListener("scroll",pedir,{passive:true});let la=innerWidth;addEventListener("resize",()=>{if(innerWidth!==la||innerWidth>799){la=innerWidth;medir()}});document.fonts?.ready.then(medir);medir();
+
+/* pó que o pincel limpa */
+if(!calmo){const sec=$(".pele"),[c1,c2]=$$("canvas",sec),a=c1.getContext("2d"),b=c2.getContext("2d"),pin=$(".pinc"),tex=new Image;let w=0,h=0,ult=null,graos=[],roda=0,auto=0,dono=false,px=-300,py=-300,tx=px,ty=py,ang=0,vista=false,limpo=false;
+ pintarPo=()=>{if(!w||!tex.naturalWidth||limpo)return;const k=Math.max(w/tex.naturalWidth,h/tex.naturalHeight);a.globalCompositeOperation="source-over";a.drawImage(tex,(w-tex.naturalWidth*k)/2,(h-tex.naturalHeight*k)/2,tex.naturalWidth*k,tex.naturalHeight*k);a.globalCompositeOperation="color";a.globalAlpha=.55;a.fillStyle=TONS[tom][1];a.fillRect(0,0,w,h);a.globalAlpha=1};
+ const medida=()=>{const d=Math.min(devicePixelRatio||1,1.5),r=sec.getBoundingClientRect();if(Math.abs(r.width-w)<2&&Math.abs(r.height-h)<90)return;w=r.width;h=r.height;[c1,c2].forEach(c=>{c.width=w*d;c.height=h*d;c.getContext("2d").setTransform(d,0,0,d,0,0)});limpo=false;pintarPo()};
+ const passa=(x,y)=>{const R=lim(w*.075,46,104);if(!ult)ult=[x,y];const dx=x-ult[0],dy=y-ult[1],n=Math.max(1,Math.ceil(Math.hypot(dx,dy)/(R*.22)));limpo=true;a.globalCompositeOperation="destination-out";
+  for(let i=1;i<=n;i++){const X=ult[0]+dx*i/n,Y=ult[1]+dy*i/n;for(let j=0;j<5;j++){const g=Math.random()*6.28,q=Math.random()*R*.42,x1=X+Math.cos(g)*q,y1=Y+Math.sin(g)*q,s=R*(.5+Math.random()*.4),G=a.createRadialGradient(x1,y1,0,x1,y1,s);G.addColorStop(0,"rgba(0,0,0,.6)");G.addColorStop(.6,"rgba(0,0,0,.28)");G.addColorStop(1,"transparent");a.fillStyle=G;a.beginPath();a.arc(x1,y1,s,0,7);a.fill()}
+   if(graos.length<260)for(let j=0;j<3;j++){const g=Math.random()*6.28;graos.push({x:X+Math.cos(g)*R*.7,y:Y+Math.sin(g)*R*.7,u:dx*.03+Math.cos(g)*1.1,v:dy*.03+Math.sin(g)*1.1-.5,r:.6+Math.random()*2.3,t:1})}}
+  ult=[x,y]};
+ const linhas=()=>{const f=$(".fala",sec).getBoundingClientRect(),s=sec.getBoundingClientRect(),n=Math.max(4,Math.round((f.height-120)/lim(w*.075,46,104)/1.15)),y0=f.top-s.top+80,y1=f.bottom-s.top-80,x0=Math.max(10,f.left-s.left),x1=Math.min(w-10,f.right-s.left);return Array.from({length:n*2},(_,i)=>{const l=i>>1,e=(i&1)^(l&1);return[e?x1:x0,y0+(y1-y0)*l/(n-1)]})};
+ let pts=[],ini=0;const comeca=()=>{pts=linhas();ini=performance.now()+500;auto=1;ult=null;px=w+200;py=pts[0][1]-120};
+ const ciclo=t=>{roda=0;if(!vista)return;
+  if(auto&&!dono){const D=520,k=(t-ini)/D;if(k>=0){const i=Math.floor(k);if(i>=pts.length-1){auto=0;tx=w*.86;ty=h*.8}else{const e=suave(k-i);tx=pts[i][0]+(pts[i+1][0]-pts[i][0])*e;ty=pts[i][1]+(pts[i+1][1]-pts[i][1])*e;passa(tx,ty)}}}
+  const vx=(tx-px);px+=(tx-px)*.35;py+=(ty-py)*.35;ang+=(lim(vx*.35,-26,26)-ang)*.12;const pw=pin.offsetWidth;pin.style.transform=`translate(${px-pw/2}px,${py-pw*.55}px) rotate(${ang-16}deg)`;pin.style.transformOrigin="50% 22%";
+  b.clearRect(0,0,w,h);b.fillStyle=TONS[tom][1];graos=graos.filter(g=>g.t>0);for(const g of graos){g.x+=g.u;g.y+=g.v;g.v+=.05;g.u*=.985;g.t-=.016;b.globalAlpha=g.t*.7;b.beginPath();b.arc(g.x,g.y,g.r,0,7);b.fill()}b.globalAlpha=1;
+  roda=requestAnimationFrame(ciclo)};
+ const mexe=e=>{const r=sec.getBoundingClientRect();tx=e.clientX-r.left;ty=e.clientY-r.top;if(!dono){dono=true;auto=0;ult=null}passa(tx,ty)};
+ sec.addEventListener("pointermove",mexe);sec.addEventListener("pointerdown",mexe);sec.addEventListener("pointerleave",()=>{ult=null});
+ let foi=false;tex.onload=()=>{medida();pintarPo()};tex.src="/demo/maquiagem/midia/pigmento.webp";new ResizeObserver(medida).observe(sec);
+ new IntersectionObserver(([e])=>{vista=e.isIntersecting;if(vista&&!roda)roda=requestAnimationFrame(ciclo)}).observe(sec);
+ new IntersectionObserver(([e])=>{if(e.isIntersecting&&!foi){foi=true;comeca()}},{threshold:.45}).observe(sec);
+ $(".dica button").onclick=()=>{limpo=false;a.globalCompositeOperation="source-over";pintarPo();dono=false;comeca()};
+}
+
+/* horário e valor */
+const OC={noiva:["Noiva",120,680],festa:["Festa",60,220],ensaio:["Ensaio",75,260],aula:["Aula",120,320]};let qtd=1;
+$("#ocs").innerHTML=Object.entries(OC).map(([k,[n]],i)=>`<label><input type="radio" name="oc" value="${k}"${i?"":" checked"}><span>${n}</span></label>`).join("");
+const hm=m=>{m=(m+1440)%1440;return String(m/60|0).padStart(2,"0")+":"+String(m%60).padStart(2,"0")},dura=m=>(m/60|0?`${m/60|0} h`:"")+(m%60?` ${m%60} min`:""),din=v=>"R$ "+v.toLocaleString("pt-BR");
+let pedidoTxt="";const conta=()=>{const k=$("[name=oc]:checked").value,[n,m,p]=OC[k],fora=$("[name=onde]:checked").value==="voce",[h,mi]=($("#hora").value||"17:00").split(":").map(Number),f=h*60+mi,d=m+(qtd-1)*45,v=p+(qtd-1)*160+(fora?60:0),i=hm(f-d),vira=f-d<0;
+ $("#qtd").textContent=qtd;$("#ini").textContent=i;$("#dur").textContent=dura(d).trim()+(vira?", no dia anterior":" de atendimento");$("#fimh").textContent=(k==="aula"?"Termina às ":"Pronta às ")+hm(f);$("#val").textContent=din(v);
+ $("#barra").innerHTML=Array.from({length:qtd},(_,j)=>`<b style="--t:${j?45:m}"></b>`).join("");$("[data-q='-1']").disabled=qtd<2;$("[data-q='1']").disabled=qtd>7;
+ pedidoTxt=`Oi, Lia! Vim pelo site.\nOcasião: ${n}\nPessoas: ${qtd}\nPronta às: ${hm(f)}\nInício: ${i}\nLocal: ${fora?"onde eu estiver":"no ateliê"}\nValor: ${din(v)}\nTem essa data livre?`};
+$(".monta form").addEventListener("input",conta);$(".monta form").addEventListener("submit",e=>e.preventDefault());$$("[data-q]").forEach(b=>b.onclick=()=>{qtd=lim(qtd+ +b.dataset.q,1,8);conta()});
+$$("[data-vai]").forEach(l=>l.addEventListener("click",()=>{$(`[name=oc][value=${l.dataset.vai}]`).checked=true;conta()}));
+$("#pedir").onclick=()=>{$("#msg").textContent=pedidoTxt;$("dialog").showModal()};conta();
+})();
+</script>
+</body>
+</html>

@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: projectRoot,
   },
+  async rewrites() {
+    return [
+      { source: "/demo/maquiagem", destination: "/demo/maquiagem/index.html" },
+    ];
+  },
   async headers() {
     return [
       {
