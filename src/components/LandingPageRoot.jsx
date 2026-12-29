@@ -251,7 +251,12 @@ function getYouTubeEmbedUrl(url = '') {
   }
 }
 
-export default function LandingPage() {
+// Enquanto o Wi-Fi não funciona, os botões de compra viram um pedido de aviso.
+const AVISO_URL = `https://wa.me/5577999358704?text=${encodeURIComponent('Olá! Vim pelo site da NexaWi Ads e quero ser avisado quando o anúncio no Wi-Fi abrir.')}`
+
+export default function LandingPage({ emBreve = false }) {
+  const contatoHref = emBreve ? AVISO_URL : '/anunciar'
+
   // Variáveis de Estado para a Barra de Status ao Vivo
   const [onlineUsers, setOnlineUsers] = useState(0);
   const [onlineReliable, setOnlineReliable] = useState(false);
@@ -1123,10 +1128,10 @@ useEffect(() => {
         Portal do Cliente
       </Link>
       <Link
-        href="/anunciar"
+        href={contatoHref}
         className="text-sm font-bold text-black bg-[#6be12f] px-5 py-2.5 rounded-xl hover:opacity-90 hover:shadow-[0_0_20px_rgba(107,225,47,0.6)] transition-all duration-300"
       >
-        Quero anunciar
+        {emBreve ? 'Quero ser avisado' : 'Quero anunciar'}
       </Link>
     </div>
 
@@ -1158,11 +1163,11 @@ useEffect(() => {
           Portal do Cliente
         </Link>
         <Link
-          href="/anunciar"
+          href={contatoHref}
           className="w-full text-xs font-bold text-black py-2.5 px-3 rounded-lg bg-[#6be12f] hover:bg-[#8cf059] hover:shadow-[0_0_22px_rgba(107,225,47,0.7)] transition-all text-center"
           onClick={() => setMobileQuickOpen(false)}
         >
-          Quero anunciar
+          {emBreve ? 'Quero ser avisado' : 'Quero anunciar'}
         </Link>
       </div>
     </div>
@@ -1177,7 +1182,7 @@ useEffect(() => {
           <div className="w-full max-w-[640px]">
             <div className="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-md text-[#8cf059] text-xs sm:text-sm font-bold mb-6 sm:mb-8 shadow-[0_0_30px_rgba(107,225,47,0.1)] hover:border-[#6be12f]/50 transition-all cursor-default">
               <span className="w-2 h-2 rounded-full bg-[#6be12f] animate-ping" />
-              {landingConfig.badge_topo}
+              {emBreve ? 'Em breve' : landingConfig.badge_topo}
             </div>
 
 <h1 className="mb-8 max-w-[640px] leading-[0.95] tracking-[-0.04em]">
@@ -1212,13 +1217,19 @@ useEffect(() => {
   </p>
 </div>
 
+            {emBreve && (
+              <p role="note" className="mb-7 max-w-[560px] rounded-xl border border-[#6be12f]/50 bg-[#6be12f]/10 px-5 py-4 text-base leading-relaxed text-white">
+                <strong className="text-[#8cf059]">Ainda não abrimos.</strong> Estamos preparando o anúncio no Wi-Fi. Chame no WhatsApp e avisamos quando estiver funcionando.
+              </p>
+            )}
+
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 w-full sm:w-auto justify-center lg:justify-start">
               <a
-                href="#planos"
+                href={emBreve ? AVISO_URL : '#planos'}
                 className="group relative px-7 sm:px-8 py-3.5 sm:py-4 bg-[#6be12f] text-black font-extrabold rounded-xl shadow-[0_0_20px_rgba(107,225,47,0.6)] hover:shadow-[0_0_50px_rgba(107,225,47,0.6)] transition-all duration-300 hover:-translate-y-1 text-center overflow-hidden"
               >
                 <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite]" />
-                {landingConfig.cta_primaria}
+                {emBreve ? 'Quero ser avisado' : landingConfig.cta_primaria}
               </a>
               <a
                 href="#como-funciona"
@@ -1832,7 +1843,7 @@ useEffect(() => {
 
 
         {/* Planos */}
-        <PlanosSection />
+        {!emBreve && <PlanosSection />}
 
 
  {/* SEÇÃO DE FAQ em caixa de vidro */}
@@ -1850,17 +1861,17 @@ useEffect(() => {
           </h2>
 
           <div className="max-w-3xl mx-auto">
-            {faqs.map((item, index) => (
+            {faqs.filter((item) => !emBreve || !/custo|começar/.test(item.question)).map((item, index) => (
               <FAQItem key={index} question={item.question} answer={item.answer} />
             ))}
           </div>
         </section>
       <div className="flex justify-center">
         <Link
-  href="/anunciar"
+  href={contatoHref}
   className="px-8 py-4 bg-[#6be12f] text-black font-extrabold rounded-xl shadow-[0_0_20px_rgba(107,225,47,0.6)] hover:shadow-[0_0_50px_rgba(107,225,47,0.6)] transition-all duration-300 hover:-translate-y-1"
 >
-          Quero receber uma proposta
+          {emBreve ? 'Quero ser avisado' : 'Quero receber uma proposta'}
         </Link>
       </div>
     </div>
@@ -1902,7 +1913,7 @@ useEffect(() => {
                 Privacidade
               </a>
               <Link
-                href="/anunciar"
+                href={contatoHref}
                 className="hover:text-[#8cf059] transition-colors"
               >
                 Contato
@@ -1923,7 +1934,7 @@ useEffect(() => {
         <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 group">
           <div className="absolute inset-0 bg-[#6be12f] rounded-full animate-ping opacity-20 group-hover:opacity-40 transition-opacity duration-500" />
           <a
-            href={`https://wa.me/5577999358704?text=${encodeURIComponent(`Olá! Vim pelo site da NexaWi Ads${/^\/(ads)?\/?$/.test(pathname || '/') ? '' : ` (página ${pathname.slice(1)})`} e quero anunciar no Wi-Fi.`)}`}
+            href={emBreve ? AVISO_URL : `https://wa.me/5577999358704?text=${encodeURIComponent(`Olá! Vim pelo site da NexaWi Ads${/^\/(ads)?\/?$/.test(pathname || '/') ? '' : ` (página ${pathname.slice(1)})`} e quero anunciar no Wi-Fi.`)}`}
             target="_blank"
             rel="noopener noreferrer"
             className="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 bg-[#6be12f] text-black rounded-full shadow-[0_0_20px_rgba(107,225,47,0.4)] hover:shadow-[0_0_40px_rgba(107,225,47,0.8)] transition-all duration-300 hover:-translate-y-2"
